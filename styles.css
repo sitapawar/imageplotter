@@ -170,7 +170,14 @@ input[type="number"]:focus {
 }
 
 .preview-section.active {
-    display: block;
+    display: flex;          /* Enables Flexbox */
+    flex-direction: column; /* Stacks elements vertically */
+    align-items: center;    /* Centers elements horizontally */
+    justify-content: center; /* Centers elements vertically (if container has height) */
+    gap: 20px;              /* Adds consistent spacing between items */
+    width: 100%;            /* Ensures it takes up the full width */
+    text-align: center;
+    
 }
 
 .preview-container {
@@ -178,10 +185,13 @@ input[type="number"]:focus {
     margin-bottom: 24px;
 }
 
+
 .preview-image {
     max-width: 100%;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     border: 1px solid rgba(255, 255, 255, 0.05);
+    height: auto;           /* Maintains aspect ratio */
+    display: block; 
 }
 
 canvas {
@@ -281,3 +291,22 @@ button:disabled {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
 }
+
+
+.footer-tag {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+        .footer-tag a {
+            color: rgba(120, 119, 198, 0.8);
+            text-decoration: none;
+            font-weight: bold;
+            transition: opacity 0.2s;
+        }
+        .footer-tag a:hover {
+            text-decoration: underline;
+            opacity: 1;
+        }
